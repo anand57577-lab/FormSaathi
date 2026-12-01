@@ -1,0 +1,10 @@
+{
+  "description": "Helps people in India discover relevant government welfare schemes, check document readiness, and prepare for applications through voice or text.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background: #f5f7fa;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    color: #0c1c30;
+  }
+
+  button,
+  select {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.large-text {
+  font-size: 18px;
+}
+
+.wave span {
+  display: block;
+  width: 3px;
+  height: 9px;
+  border-radius: 999px;
+  background: #8fded4;
+}
+
+.wave.active span {
+  animation: wave 800ms ease-in-out infinite alternate;
+}
+
+@keyframes wave {
+  to {
+    height: 28px;
+    background: #128be6;
+  }
+}
+
+.reduce-motion * {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
